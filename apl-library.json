@@ -3,7 +3,7 @@
  "package": "xdoctest",
  "version": "1.0.0",
  "title": "مكتبة xdoctest للغة APL",
- "description": "مكتبة xdoctest للغة APL. كلمات عربية للغة APL تلف حزمة xdoctest.",
+ "description": "تشغيل أمثلة التوثيق كاختبارات بأسماء عربية: التحليل والتوجيهات.",
  "entry": "xdoctest_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
