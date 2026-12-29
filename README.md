@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة xdoctest للغة APL
 
 مكتبة xdoctest للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `xdoctest`.
